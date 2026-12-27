@@ -1,9 +1,19 @@
 from pathlib import Path
-from PIL import Image
 import numpy as np
+import png
+
+
+def pixels(path, alpha):
+    reader = png.Reader(filename=str(path))
+    width, height, rows, _ = reader.asRGBA8() if alpha else reader.asRGB8()
+    return np.vstack([np.asarray(row, dtype=np.uint8) for row in rows]).reshape(
+        height, width, 4 if alpha else 3
+    )
+
+
 src = Path.home() / 'Downloads/Sortiert/Bilder'
-a = np.array(Image.open(src/'activi-a-ai-logo-gradient-transparent.png'))
-w = np.array(Image.open(src/'activi-a-ai-logo-gradient-white.png'))
+a = pixels(src/'activi-a-ai-logo-gradient-transparent.png', True)
+w = pixels(src/'activi-a-ai-logo-gradient-white.png', False)
 y,x = np.indices(a.shape[:2])
 inside = (a[:,:,3]>250) & (w[:,:,0]<46) & (y<757) & (x>180)
 def hx(rgb): return '#%02X%02X%02X'%tuple(np.rint(rgb).astype(int))

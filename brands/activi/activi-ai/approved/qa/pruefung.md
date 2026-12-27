@@ -8,7 +8,7 @@ Beide zeigen weiche Kanten. Bei der transparenten Version kommen ein
 heller Saum und ein schmaler Streifen ganz links hinzu. Diese gehören
 nicht zum neuen Signet. Die weiße Vorlage dient als Konturreferenz.
 
-`extract-colors.py` mit Python, NumPy und Pillow liest beide Originale aus
+`extract-colors.py` mit Python, NumPy und PyPNG liest beide Originale aus
 Downloads/Sortiert/Bilder. Das Skript sucht je Balken die Verlaufsachse
 mit geringem Farbfehler und nimmt den Median in 13 Abschnitten. Der erste
 Wert der Ausgabe ist der mittlere quadratische Fehler, der zweite die
