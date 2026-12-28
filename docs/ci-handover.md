@@ -12,6 +12,14 @@ und Überschriften gilt Outfit 570. Inter bleibt Leseschrift, JetBrains
 Mono für technische Angaben. Produkte: Activi Agent Builder, Activi Voice,
 MacAss für MacBook und I-Ass für iPhone.
 
+## Produkt-UX
+
+Die [Repository-Regeln](../AGENTS.md) unterscheiden Markenexport und App-Design.
+Die [Helltürkis-Variante](../brands/activi/activi-ai/products-ux/UX-GUIDE.md)
+liegt neben `approved/`. Die [Screenübersicht](../brands/activi/activi-ai/products-ux/DESIGN-DECISIONS.md)
+verlinkt alle Prototypen. Diese gehören nicht ins Marken-ZIP. Die Paketchecks
+prüfen `approved/` und `concepts/`; die Produkt-UX separat nach UX-Guide testen.
+
 ## Verfahren für Agenten
 
 1. Vom aktuellen main abzweigen. Nur beauftragte Pfade ändern.
